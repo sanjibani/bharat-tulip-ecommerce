@@ -1,5 +1,7 @@
 # 🌷 BHARAT TULIP
 
+**🌍 Live Demo:** [https://bharat-tulip-ecommerce.vercel.app/](https://bharat-tulip-ecommerce.vercel.app/)
+
 ![Vibrant Home Page](docs/screenshots/home.png)
 
 Bharat Tulip is a premium digital marketplace platform designed to empower India's finest artisans directly by connecting their authentic, handcrafted heritage treasures to a global audience.
